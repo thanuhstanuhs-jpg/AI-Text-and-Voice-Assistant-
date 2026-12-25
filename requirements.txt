@@ -1,0 +1,8 @@
+
+streamlit
+google-genai
+deep-translator
+gTTS
+SpeechRecognition
+wikipedia
+pypdf
