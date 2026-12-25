@@ -1,0 +1,5 @@
+streamlit
+deep-translator
+pypdf
+SpeechRecognition
+gTTS
