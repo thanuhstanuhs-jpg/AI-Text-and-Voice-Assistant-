@@ -1,5 +1,0 @@
-streamlit
-wikipedia
-deep-translator
-gTTS
-SpeechRecognition
